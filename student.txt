@@ -1,0 +1,8 @@
+STUDENT DETAILS
+====================
+Name       : Manjari S
+Roll No    : 612922103071
+Department : ECE
+College    : VCEW
+Phone      : 6369489999
+Email      : Manj@gmail.com
